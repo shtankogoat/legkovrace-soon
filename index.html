@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://mc.yandex.ru https://mc.yandex.com; frame-src https://mc.yandex.ru; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com wss://mc.yandex.ru; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Гонка Легкова 2027 — скоро</title>
+<meta name="description" content="Гонка Легкова 2027, 12–14 февраля, Лужники. Регистрация откроется 1 декабря в 11:50.">
+<meta name="yandex-verification" content="d64ddfb8a16562ba">
+<meta name="theme-color" content="#14213a">
+<meta property="og:title" content="Гонка Легкова 2027 — регистрация скоро откроется">
+<meta property="og:description" content="12–14 февраля 2027, Лужники. Регистрация откроется 1 декабря в 11:50.">
+<meta property="og:image" content="img/OpenGraphImage.jpg">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="apple-touch-icon" href="img/favicon-180.png">
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--navy:#14213a;--red:#c40a1a;--red2:#e0142a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Manrope,system-ui,sans-serif;color:#fff;background:var(--navy);overflow:hidden}
+::selection{background:var(--red);color:#fff}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:8px}
+.bg{position:fixed;inset:0;background:url(img/hero.jpg) center top/cover;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.07)}}
+.sh{position:fixed;inset:0;background:linear-gradient(180deg,rgba(20,33,58,.55),rgba(20,33,58,.8) 60%,rgba(20,33,58,.95))}
+.snow{position:fixed;inset:0;pointer-events:none;background:url(img/snow.svg) center/600px;opacity:.25;animation:sn 40s linear infinite}
+@keyframes sn{to{background-position:0 600px}}
+main{position:relative;z-index:2;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 20px 40px}
+.logo{position:fixed;top:0;left:0;right:0;z-index:3;display:flex;align-items:center;gap:12px;padding:26px clamp(20px,4vw,60px);font:700 18px Unbounded,sans-serif;color:#fff;text-decoration:none}
+.logo img{height:30px;width:auto}
+.tag{display:inline-block;background:var(--red);font:700 13px Unbounded,sans-serif;text-transform:uppercase;padding:10px 20px;border-radius:999px}
+h1{font:900 clamp(40px,9vw,128px)/1 Unbounded,sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin:26px 0 14px}
+.sub{font-size:clamp(16px,2vw,22px);max-width:640px;opacity:.92;line-height:1.5}
+.cd{display:flex;gap:clamp(8px,2vw,22px);margin:38px 0 34px}
+.cd div{min-width:clamp(70px,12vw,130px);padding:clamp(14px,2vw,24px) 10px;border-radius:22px;background:rgba(255,255,255,.1);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2)}
+.cd b{display:block;font:900 clamp(30px,6vw,64px)/1 Unbounded,sans-serif;font-variant-numeric:tabular-nums}
+.cd span{display:block;margin-top:8px;font-size:clamp(11px,1.4vw,14px);text-transform:uppercase;letter-spacing:.08em;opacity:.8}
+.btn{display:none;align-items:center;gap:10px;background:var(--red);color:#fff;font:700 15px Unbounded,sans-serif;text-transform:uppercase;padding:20px 34px;border-radius:999px;text-decoration:none;cursor:pointer;transition:.25s;box-shadow:0 12px 30px -10px rgba(196,10,26,.6)}
+.btn:hover{background:var(--red2);transform:translateY(-2px)}
+.live .btn{display:inline-flex}.live .cd,.live .when{display:none}
+.when{font:700 14px Unbounded,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.soc{display:flex;gap:10px;margin-top:34px}
+.soc a{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;cursor:pointer;transition:.25s}
+.soc a:hover{background:var(--red);transform:translateY(-2px)}
+.soc img{width:20px;height:20px}
+@media(max-width:600px){.logo{font-size:15px;padding:20px}.logo img{height:26px}.cd div{min-width:0;flex:1}}
+@media(prefers-reduced-motion:reduce){.bg,.snow{animation:none}}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="sh"></div><div class="snow"></div>
+<a class="logo" href="./"><img src="img/mark.svg" alt=""><span>Гонка Легкова 2027</span></a>
+<main id="m">
+ <span class="tag">12–14 февраля 2027 · Лужники</span>
+ <h1>Скоро</h1>
+ <p class="sub">Регистрация на Гонку Легкова откроется 1 декабря в 11:50. Все гонки появятся на сайте регистрации в то же время.</p>
+ <div class="cd" role="timer" aria-live="off"><div><b id="d">00</b><span>дней</span></div><div><b id="h">00</b><span>часов</span></div><div><b id="mi">00</b><span>минут</span></div><div><b id="s">00</b><span>секунд</span></div></div>
+ <p class="when">Старт регистрации — 1 декабря, 11:50 (МСК)</p>
+ <a class="btn" href="https://reg.legkovrace.ru/" target="_blank" rel="noopener">Зарегистрироваться</a>
+ <div class="soc"><a href="https://t.me/legkovrace" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><img src="img/tg.svg" alt=""></a><a href="https://vk.com/legkovrace" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте"><img src="img/vk.svg" alt=""></a></div>
+</main>
+<script>
+(function(){
+var T=Date.parse('2026-12-01T11:50:00+03:00'),m=document.getElementById('m'),q=function(i){return document.getElementById(i)};
+function p(n){return n<10?'0'+n:''+n}
+function tick(){var l=T-Date.now();if(l<=0){m.classList.add('live');document.querySelector('.sub').textContent='Регистрация открыта! Выбирай свою гонку.';document.querySelector('h1').textContent='Старт!';return}
+var s=Math.floor(l/1000);q('d').textContent=p(Math.floor(s/86400));q('h').textContent=p(Math.floor(s%86400/3600));q('mi').textContent=p(Math.floor(s%3600/60));q('s').textContent=p(s%60);setTimeout(tick,500)}
+tick()})();
+</script>
+<script src="js/consent.js"></script>
+</body></html>
