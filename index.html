@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://yastatic.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://mc.yandex.ru https://mc.yandex.com; frame-src https://mc.yandex.ru; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com wss://mc.yandex.ru; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://mc.yandex.ru ; frame-src https://mc.yandex.ru; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com wss://mc.yandex.ru; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Гонка Легкова 2027 — скоро</title>
 <meta name="description" content="Гонка Легкова 2027, 12–14 февраля, Лужники. Регистрация откроется 1 декабря в 12:14.">
@@ -74,5 +74,4 @@ function tick(){var l=T-Date.now();if(l<=0){m.classList.add('live');document.que
 var s=Math.floor(l/1000);q('d').textContent=p(Math.floor(s/86400));q('h').textContent=p(Math.floor(s%86400/3600));q('mi').textContent=p(Math.floor(s%3600/60));q('s').textContent=p(s%60);setTimeout(tick,500)}
 tick()})();
 </script>
-<script src="js/consent.js"></script>
 </body></html>
